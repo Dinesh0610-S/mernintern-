@@ -1,0 +1,16 @@
+button
+    {
+        background-color: blue;
+        color: white;
+        padding: 15px 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+    nav
+    {
+        text-align: right;
+        
+    }
+
